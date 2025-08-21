@@ -1,0 +1,340 @@
+*{
+	padding:0px;
+	margin:0px;
+	box-sizing:border-box;
+}
+
+.box-1 img{
+	
+	height:100px;
+	width:150px;
+	position:absolute;
+	top:10vh;
+	transform:rotatey(180deg);
+}
+
+
+
+.box-3 img{
+	height:100px;
+	width:100px;
+	position:absolute;
+	top:10vh;
+}
+
+.box-4{
+	background-image: url(https://static.vecteezy.com/system/resources/previews/023/652/055/original/empty-asphalt-road-with-two-sidewalks-in-isolated-on-transparent-background-png.png);
+	height:110vh;
+	width:100%;
+	position:absolute;
+	top:2vh;
+}
+
+.box-5{
+	 background-image: url(https://static.vecteezy.com/system/resources/previews/009/397/982/non_2x/stone-bridge-clipart-design-illustration-free-png.png);
+	 height:24vh;
+	 width:100%;
+	 position:absolute;
+	 top:53vh;
+}
+
+.box-6 img{
+	transform:rotatey(180deg);
+	height:113px;
+	width:410px;
+	position:absolute;
+	top:79vh;
+}
+
+
+.box-7 img{
+	/* transform:rotatey(180deg); */
+	height:156px;
+	width:408px;
+	position:absolute;
+	top:55vh;
+}
+
+.box-8 img{
+	/* transform:rotatey(180deg); */
+	height:184px;
+	width:355px;
+	position:absolute;
+	top:48vh;
+	left:25vw;
+}
+
+.box-9 img{
+	/* transform:rotatey(180deg); */
+	height:184px;
+	width:355px;
+	position:absolute;
+	top:48vh;
+	left:50vw;
+}
+
+.text img{
+	/* transform:rotatey(180deg); */
+	height:184px;
+	width:355px;
+	position:absolute;
+	top:48vh;
+	left:74vw;
+}
+
+.text-2 img{
+	/* transform:rotatey(180deg); */
+	height:90px;
+	width:100px;
+	position:absolute;
+	top:64vh;
+	left:73vw;
+}
+
+.text-3 img{
+	/* transform:rotatey(180deg); */
+	height:90px;
+	width:100px;
+	position:absolute;
+	top:64vh;
+	left:46vw;
+}
+
+.text-4 img{
+	/* transform:rotatey(180deg); */
+	height:90px;
+	width:100px;
+	position:absolute;
+	top:64vh;
+	left:60vw;
+}
+.text-5 img{
+	/* transform:rotatey(180deg); */
+	height:134px;
+	width:265px;
+	position:absolute;
+	top:56vh;
+	left:79vw;
+}
+.text-9 img{
+	/* transform:rotatey(180deg); */
+	height:45px;
+	width:41px;
+	position:absolute;
+	top:72vh;
+	left:25vw;
+}
+
+.text-10 img{
+	/* transform:rotatey(180deg); */
+	height:129px;
+	width:410px;
+	position:absolute;
+	top:83vh;
+	animation:movebu 6s linear infinite;
+}
+
+
+
+.text-6 img{
+	/* transform:rotatey(180deg); */
+	height:95px;
+	width:127px;
+	position:absolute;
+	top:65vh;
+	left:27vw;
+	animation:moveman 20s linear infinite;
+}
+
+@keyframes movebu{
+	
+	0%{
+		margin-left:100%;
+	}
+	
+	100%{
+	   margin-left:-500px;
+	}
+}
+
+@keyframes movecar1{
+	
+	0%{
+		margin-left:800vw;
+	}
+	
+	100%{
+	   margin-left:-700px;
+	}
+}
+
+@keyframes moveman{
+	
+	0%{
+		margin-left:-500px;
+	}
+	
+	100%{
+	   margin-left:100%;
+	}
+}
+
+.text-7 img{
+	transform:rotatey(180deg);
+	height:95px;
+	width:127px;
+	position:absolute;
+	top:65vh;
+	left:27vw;
+	animation:movem 30s linear infinite;
+}
+@keyframes movem{
+	
+	0%{
+		margin-left:100%;
+	}
+	
+	100%{
+	   margin-left:-400px;;
+	}
+}
+
+.text-8 img{
+	transform:rotatey(180deg);
+	height:93px;
+	width:127px;
+	position:absolute;
+	top:64vh;
+	left:27vw;
+	animation:movegirl 20s linear infinite;
+}
+@keyframes movegirl{
+	
+	0%{
+		margin-left:100%;
+	}
+	
+	100%{
+	   margin-left:-400px;;
+	}
+}
+
+ body{
+	overflow:hidden;
+}
+	.box-2{
+      background-image: url(https://plus.unsplash.com/premium_photo-1664304423623-4f9d5ed90b4f?q=80&w=2068&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+	  height:100vh;
+	  width:100vw;
+	  background-attachment:fixed;
+	  background-size:cover;
+}
+
+.box-1 img{
+	 animation:movebus 10s linear infinite;
+}
+
+.box-2 img{
+	 animation:moveimg 10s linear infinite;
+}
+
+.box-3 img{
+	 animation:movebird 20s linear infinite;
+}
+
+.box-6{
+	animation:movecar 5s linear infinite;
+}
+
+@keyframes moveimg{
+	
+	0%{
+		margin-left:100%;
+	}
+	
+	100%{
+	   margin-left:-20px;
+	}
+}
+
+@keyframes movecar{
+	
+	0%{
+		margin-left:-410px;
+	}
+	
+	100%{
+	   margin-left:100% ;
+	}
+}
+
+@keyframes movebus{
+	
+	0%{
+		margin-left:-50px;
+	}
+	
+	100%{
+	   margin-left:100%;
+	}
+}
+
+@keyframes movebird{
+	
+	0%{
+		margin-left:-50px;
+	}
+	
+	100%{
+	   margin-left:100%;
+	}
+}
+
+/* .box{ */
+	
+	/* height:100px; */
+	/* width:100px; */
+	/* background-color:red; */
+	/* position:absolute; */
+	/* border-radius:50%; */
+	/* transition:all 0.7s linear; */
+	/* animation:boxmove 30s linear infinite ; */
+	/* background-size:cover; */
+/* } */
+
+/* @keyframes boxmove{ */
+	
+	/* 0%{ */
+		
+	  /* margin-top:25%; */
+		/* margin-left:-100px; */
+       /* animation-fast:		 */
+	/* } */
+	/* 25%{ */
+		/* background:repeating-radial-gradient(circle, red, gold, blue); */
+		/* margin-top:200px; */
+		/* margin-left:-100px; */
+		
+	/* } */
+	/* 50%{ */
+		
+		/* background:repeating-radial-gradient(circle, #FFF700, #FFDE59, #87CEEB ); */
+		/* margin-top:100px; */
+		/* margin-left:400px; */
+		
+		
+	/* } */
+	/* 75%{ */
+		/* background:repeating-radial-gradient(circle, #FFF700, #FFDE59, #87CEEB ); */
+		/* margin-top:100px; */
+		/* margin-left:800px; */
+		
+	/* } */
+	/* 100%{ */
+		/* background:repeating-radial-gradient(circle, red, gold,   blue); */
+		/* margin-top:200px; */
+		/* margin-left:1200px; */
+		
+	/* } */
+	
+/* }   */
